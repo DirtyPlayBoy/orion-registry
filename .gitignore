@@ -8,3 +8,6 @@ venv/
 *.orionplugin
 .DS_Store
 Thumbs.db
+
+# Kilo workspace (локальная конфигурация, не публикуется)
+.kilo/
