@@ -1,5 +1,10 @@
 # orion-registry
 
+<p align="center">
+<a href="https://github.com/DirtyPlayBoy/orion-registry/actions"><img src="https://img.shields.io/github/actions/workflow/status/DirtyPlayBoy/orion-registry/security-scan.yml?style=flat-square&label=security-scan" alt="security-scan"></a> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT">
+</p>
+
+
 Официальный каталог плагинов [Orion](https://github.com/DirtyPlayBoy/ORION).
 
 Байты плагина лежат на **GitHub Release** автора. В этом репозитории только pin:
